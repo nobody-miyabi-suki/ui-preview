@@ -3,6 +3,10 @@
 Renders the MAI Core TFT screens on your PC, using your real firmware drawing code.
 No ESP32 needed.
 
+## UI Preview
+
+![MAI Core V2.6 UI Preview](assets/2.6.png)
+
 ## How it works
 - `stubs/` fake Arduino/Adafruit headers. The fake display prints each draw call
   (`frrect`, `fcirc`, `text`, ...) instead of drawing.
