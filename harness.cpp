@@ -37,11 +37,14 @@ int main(){
     m.itemCount = 0;
     frame("empty"); m.selected = 0; m.drawFileMenu();
 
+#if MAI_ENABLE_AUDIO
     // audio screen
     strcpy(curPath, "/media/audio/DICE AND ROLL.wav");
     playing = true; framesTotal = 1000; framesPushed = 450; rbHead = rbTail = 0;
     g_ms = 1234;
     frame("audioplay"); volumePercent = 55; m.drawAudioScreen();
+
+#endif
 
     frame("clock"); g_ms = 3723000; clockFrameDrawn = false; m.drawClock();
     frame("wait"); waitFrameDrawn = false; g_ms += 1000; m.drawWait();
